@@ -1,20 +1,20 @@
 {
-  "name": "funcparserlib",
-  "package": "funcparserlib",
-  "version": "1.0.0",
-  "title": "مكتبة funcparserlib — مكتبة funcparserlib للغة APL للغة APL",
-  "description": "مكتبة funcparserlib للغة APL. كلمات عربية للغة APL تلف حزمة funcparserlib.",
-  "entry": "funcparserlib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "funcparserlib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "funcparserlib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-funcparserlib"
+ "name": "funcparserlib",
+ "package": "funcparserlib",
+ "version": "1.0.0",
+ "title": "مكتبة funcparserlib للغة APL",
+ "description": "مكتبة funcparserlib للغة APL. كلمات عربية للغة APL تلف حزمة funcparserlib.",
+ "entry": "funcparserlib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "funcparserlib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "funcparserlib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-funcparserlib"
 }
