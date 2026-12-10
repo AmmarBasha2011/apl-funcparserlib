@@ -3,7 +3,7 @@
  "package": "funcparserlib",
  "version": "1.0.0",
  "title": "مكتبة funcparserlib للغة APL",
- "description": "مكتبة funcparserlib للغة APL. كلمات عربية للغة APL تلف حزمة funcparserlib.",
+ "description": "بناء محلّلات نصية بالمزج الوظيفي بأسماء عربية: المحلّل الأساسي وتشغيله.",
  "entry": "funcparserlib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
